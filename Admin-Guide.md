@@ -9,7 +9,7 @@
 3. (Optional) install one of the supported resourcepack hosts:
    **CraftEngine**, **ItemsAdder**, **Nexo** or **Oraxen** — the
    included resourcepack will be auto-injected. See
-   [Resource-Pack.md](Resource-Pack.md).
+   [Resource-Pack.md](https://github.com/tnhzr/Immersive-Health-System/wiki/Resource-Pack).
 4. Adjust `config.yml`, restart (or `/ihs reload`).
 
 ## Commands
