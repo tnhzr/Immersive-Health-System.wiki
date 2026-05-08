@@ -8,23 +8,23 @@ laboratory system to PaperMC servers. The wiki is split between
 
 ## Players
 
-- [Player Guide](Player-Guide.md) — what you'll see in-game, how to get
+- [Player Guide](https://github.com/tnhzr/Immersive-Health-System/wiki/Player-Guide) — what you'll see in-game, how to get
   sick, how to recover, what the tranquilizer does.
 
 ## Server admins
 
-- [Admin Guide](Admin-Guide.md) — installation, commands, permissions,
+- [Admin Guide](https://github.com/tnhzr/Immersive-Health-System/wiki/Admin-Guide) — installation, commands, permissions,
   configuration files.
-- [Resource Pack](Resource-Pack.md) — how IHS delivers its visuals and
+- [Resource Pack](https://github.com/tnhzr/Immersive-Health-System/wiki/Resource-Pack) — how IHS delivers its visuals and
   sounds (CraftEngine / ItemsAdder / Nexo / Oraxen / manual).
-- [Compatibility](Compatibility.md) — server / client / Java version
+- [Compatibility](https://github.com/tnhzr/Immersive-Health-System/wiki/Compatibility-Matrix) — server / client / Java version
   matrix.
 
 ## Developers
 
-- [Developer API](Developer-API.md) — using `IHSApi` from your own
+- [Developer API](https://github.com/tnhzr/Immersive-Health-System/wiki/Developer-API) — using `IHSApi` from your own
   plugin, plus the available Bukkit events.
-- [Forking](Forking.md) — renaming the plugin, swapping textures,
+- [Forking](https://github.com/tnhzr/Immersive-Health-System/wiki/Forking-IHS) — renaming the plugin, swapping textures,
   publishing your own derivative.
 
 ## Source code
